@@ -1,0 +1,308 @@
+.logo-fallback {
+  font:
+    italic 800 25px Arial,
+    sans-serif;
+  letter-spacing: -0.08em;
+  color: #fff;
+}
+
+.site-nav .btn-nav-cta,
+.site-nav .btn-nav {
+  margin-left: 8px;
+  min-height: 42px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #087fb9;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(0, 40, 70, 0.16);
+  transition: all 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.site-nav .btn-nav-cta:hover,
+.site-nav .btn-nav:hover {
+  background: #fdfeff;
+  color: #055e8a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 40, 70, 0.24);
+}
+
+.hero>.container-narrow>.section-head {
+  position: relative;
+  z-index: 1;
+}
+
+.hero>.container-narrow>.section-head .eyebrow-chip {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.13);
+  border-color: rgba(255, 255, 255, 0.38);
+}
+
+.hero>.container-narrow>.section-head .dot {
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.16);
+}
+
+.hero>.container-narrow>.section-head .lead {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.hero>.container-narrow>.section-head .btn-primary-lg {
+  background: #fff;
+  color: #087fb9;
+}
+
+.bento-card,
+.plan-card,
+.cert-info-cell,
+.contact-info-block {
+
+  background: rgba(255, 255, 255, 0.74);
+  border: 2px solid var(--mint-dark);
+  box-shadow: 0 15px 35px rgba(20, 137, 190, 0.08);
+  backdrop-filter: blur(13px);
+}
+
+.plan-card.featured {
+  background: linear-gradient(145deg, #087eb9e5, #32ace0d7);
+  border-color: transparent;
+}
+
+.plan-card.featured .plan-kind {
+  color: #d8f7ff;
+}
+
+.plan-cta {
+  background: #087fb9;
+  color: #fff;
+  box-shadow: none;
+}
+
+.plan-card.featured .plan-cta {
+  background: #fff;
+  color: #087fb9;
+}
+
+.contact-info-row {
+  background: transparent;
+}
+
+.form-control-custom {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(56, 165, 215, 0.25);
+}
+
+body>footer:not(.site-footer) {
+  background: linear-gradient(135deg, #087fb9, #123d70);
+}
+
+body>footer:not(.site-footer) .footer-bottom {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+:root {
+  --interagi-blue: #2fabe0;
+  --interagi-deep: #087fb9;
+  --interagi-coral: #ff8677;
+  --interagi-ice: #eaf8ff;
+}
+
+.nav-logo-original img {
+  display: block;
+  width: 200px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.site-nav {
+  border-radius: 0;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: linear-gradient(90deg, rgba(14, 118, 172, 0.9), rgba(35, 155, 208, 0.84));
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 12px 35px rgba(5, 54, 88, 0.22), inset 0 1px 1px rgba(255, 255, 255, 0.45);
+}
+
+.site-nav.is-scrolled {
+  top: 20px;
+  width: min(1180px, calc(100% - 40px));
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: linear-gradient(90deg, rgba(8, 98, 146, 0.96), rgba(22, 137, 186, 0.94));
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 16px 40px rgba(4, 42, 69, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+.site-nav .nav-link-item {
+  color: rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  transition: all 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.site-nav .nav-link-item:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+.site-nav .nav-link-item.active {
+  color: #086b9d;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 32, 58, 0.16);
+  font-weight: 800;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.site-nav .nav-toggle span {
+  background: #fff;
+}
+
+.hero {
+  background:
+    radial-gradient(circle at 83% 31%,
+      rgba(120, 233, 231, 0.42),
+      transparent 26%),
+    radial-gradient(circle at 12% 82%,
+      rgba(102, 187, 255, 0.28),
+      transparent 28%),
+    linear-gradient(135deg, #0d88bf, #23a2d5 50%, #4ec4e3);
+  color: #fff;
+}
+
+.hero h1 {
+  color: #fff;
+}
+
+.hero h1 em,
+.hero .eyebrow {
+  color: #fff;
+}
+
+.hero .eyebrow span {
+  background: #fff;
+  box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.2);
+}
+
+.hero .lead {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.hero .text-link,
+.hero .trust-row strong {
+  color: #fff;
+}
+
+.trust-row p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.trust-row .avatars i {
+  border-color: #36b0e4;
+}
+
+.hero-panel {
+  background: rgba(7, 91, 141, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  box-shadow: 0 28px 55px rgba(4, 79, 123, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.panel-screen {
+  background: rgba(7, 67, 112, 0.25);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.panel-bottom {
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.hero-glow {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.services {
+  background: linear-gradient(180deg, #fff, #f2fbff);
+}
+
+.service-card {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(69, 172, 217, 0.2);
+  backdrop-filter: blur(12px);
+}
+
+.service-card:hover {
+  border-color: var(--interagi-blue);
+  box-shadow: 0 20px 45px rgba(20, 147, 206, 0.14);
+}
+
+.featured-card {
+  background: linear-gradient(145deg, #087fb9, #24a9dc);
+}
+
+.featured-card .service-icon {
+  background: rgba(255, 255, 255, 0.19);
+  color: #fff;
+}
+
+.featured-card .card-link b {
+  color: #fff;
+}
+
+.process-section {
+  background: linear-gradient(120deg, #e6f8ff, #f9fdff);
+}
+
+.btn-primary {
+  background: #fff;
+  color: #087fb9;
+  box-shadow: 0 14px 28px rgba(4, 91, 142, 0.23);
+}
+
+.btn-outline {
+  border-color: rgba(8, 127, 185, 0.35);
+  background: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(8px);
+}
+
+.cta-box {
+  background: linear-gradient(110deg, #118dcb, #38b9e4);
+  box-shadow: 0 20px 55px rgba(10, 136, 197, 0.22);
+}
+
+.cta-box h2,
+.cta-box .kicker {
+  color: #fff;
+}
+
+.btn-light {
+  color: #087fb9;
+}
+
+.site-footer {
+  background: linear-gradient(135deg, #087fb9, #123d70);
+}
+
+.site-footer .nav-logo-original img {
+  width: 200px;
+}
+
+@media (max-width: 620px) {
+  .nav-logo-original img {
+    width: 150px;
+    height: auto;
+  }
+
+  .site-nav .nav-links.open {
+    background: #0d8bc8f7;
+  }
+
+}
